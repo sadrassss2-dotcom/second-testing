@@ -1,0 +1,13 @@
+dj-database-url
+Django
+django-crispy-forms
+django-heroku
+django-storages
+gunicorn
+psycopg2
+asgiref
+Pillow
+pytz
+sqlparse
+django-taggit
+djangorestframework
